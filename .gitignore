@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.db
+.env
+reports/daily_*.md
+reports/msg_*.txt
+reports/applications/
+reports/cron.log
+challenges/*_solution.py

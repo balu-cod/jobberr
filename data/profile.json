@@ -1,0 +1,92 @@
+{
+  "name": "Kodimurthi Bhalavardan",
+  "location": "Kadapanagayapalli, Andhra Pradesh, India",
+  "local_news_query": "Andhra Pradesh Kadapa Madanapalle India technology startups",
+  "experience_level": "Internship & New Grad / Entry-Level",
+  "target_roles": [
+    "Software Engineer",
+    "Software Engineering Intern",
+    "Backend Engineer",
+    "Full Stack Developer",
+    "AI/ML Engineer",
+    "Machine Learning Intern",
+    "Data Scientist"
+  ],
+  "skills": [
+    "Python",
+    "JavaScript",
+    "TypeScript",
+    "SQL",
+    "Git",
+    "REST APIs",
+    "Playwright",
+    "AI Engineering",
+    "LLM",
+    "LLM Agents",
+    "Ollama",
+    "RAG",
+    "Workflow Automation",
+    "Browser Extensions",
+    "FastAPI",
+    "Docker",
+    "Linux",
+    "Data Structures & Algorithms",
+    "System Design"
+  ],
+  "learning_goals": [
+    "LLM Agents & RAG",
+    "System Design",
+    "Kubernetes",
+    "FastAPI",
+    "Distributed Systems"
+  ],
+  "preferred_locations": [
+    "Remote",
+    "Kadapanagayapalli",
+    "Madanapalle",
+    "Kadapa",
+    "Bengaluru",
+    "Hyderabad",
+    "India"
+  ],
+  "portals": [
+    "LinkedIn",
+    "Wellfound",
+    "Internshala",
+    "YC Work at a Startup",
+    "GitHub",
+    "Naukri",
+    "Indeed",
+    "Glassdoor",
+    "Arbeitnow",
+    "RemoteOK",
+    "HackerNews"
+  ],
+  "notifications": {
+    "email": "kodimurthybalu@gmail.com",
+    "telegram_enabled": false,
+    "discord_enabled": false,
+    "slack_enabled": false,
+    "whatsapp_enabled": false
+  },
+  "education": "B.Tech CSE at MITS Madanapalle | Engineering Diploma (8.70 SGPA)",
+  "github": "https://github.com/balu-cod",
+  "projects": [
+    {
+      "name": "Career Agent System (CAS)",
+      "summary": "Autonomous multi-agent job scraping, resume tailoring, and Gmail outreach pipeline (Python, Playwright, LLM routing)"
+    },
+    {
+      "name": "AI Handoff Brain",
+      "summary": "Browser extension & intelligence engine transferring state, memory, and skills across LLM interfaces including Ollama"
+    },
+    {
+      "name": "ResQ-Guard 108/112",
+      "summary": "Full-stack emergency CAD and dynamic dispatch MVP with acoustic screening"
+    },
+    {
+      "name": "StudentOS",
+      "summary": "Modular local-first CLI and web workspace for daily scheduling and automated portal workflows"
+    }
+  ]
+}
