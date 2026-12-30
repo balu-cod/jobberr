@@ -93,30 +93,30 @@ def hunt_arbeitnow(limit: int = 25) -> List[Dict[str, Any]]:
     return jobs
 
 
-def hunt_remoteok(limit: int = 20) -> List[Dict[str, Any]]:
+def hunt_jobicy(limit: int = 20) -> List[Dict[str, Any]]:
     jobs: List[Dict[str, Any]] = []
     try:
-        data = fetch_json("https://remoteok.com/api")
-        for item in data[1:] if isinstance(data, list) else []:
-            title = item.get("position", "")
-            tags = " ".join(item.get("tags", []))
-            if not title or not is_relevant(title, tags):
+        data = fetch_json("https://jobicy.com/api/v2/remote-jobs?count=25")
+        for item in data.get("jobs", []):
+            title = item.get("jobTitle", "")
+            industry = " ".join(item.get("jobIndustry", [])) if isinstance(item.get("jobIndustry"), list) else str(item.get("jobIndustry", ""))
+            if not title or not is_relevant(title, industry):
                 continue
             jobs.append(
                 {
-                    "portal": "RemoteOK",
+                    "portal": "Jobicy",
                     "external_id": str(item.get("id", "")),
                     "title": title,
-                    "company": item.get("company", "Unknown"),
-                    "location": item.get("location", "Remote"),
+                    "company": item.get("companyName", "Unknown"),
+                    "location": item.get("jobGeo", "Remote"),
                     "url": item.get("url", ""),
-                    "description": item.get("description", "")[:4000],
+                    "description": item.get("jobDescription", "")[:4000],
                 }
             )
             if len(jobs) >= limit:
                 break
     except Exception as e:
-        print(f"[RemoteOK] fetch skipped: {e}", file=sys.stderr)
+        print(f"[Jobicy] fetch skipped: {e}", file=sys.stderr)
     return jobs
 
 
@@ -211,7 +211,7 @@ def run_hunt(mm: MemoryManager) -> Dict[str, Any]:
     all_jobs: List[Dict[str, Any]] = []
     all_jobs.extend(hunt_remotive())
     all_jobs.extend(hunt_arbeitnow())
-    all_jobs.extend(hunt_remoteok())
+    all_jobs.extend(hunt_jobicy())
     all_jobs.extend(hunt_hn_hiring())
 
     new_count = 0

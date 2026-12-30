@@ -21,7 +21,7 @@ flowchart TB
     end
 
     subgraph Agents["Specialized Agents (100% Free / Stdlib)"]
-        PH["portal_hunter.py\n(Remotive, Arbeitnow, RemoteOK, HN + Gated Links)"]
+        PH["portal_hunter.py\n(Remotive, Arbeitnow, Jobicy, HN + Gated Links)"]
         JE["job_detail_enricher.py\n(Role Type, Domain, Skills, Match Score)"]
         TC["tech_context_agent.py\n(Dev.to, HN Trends & Skill Gaps)"]
         NA["news_agent.py\n(TechCrunch, HN & Local Google News RSS)"]
